@@ -6,7 +6,7 @@ categories: [Life]
 images: 
 ---
 
-![Warren Buffett](posts/images/buffett.png)
+![Warren Buffett](/posts/images/buffett.png)
 
 When I was in school, I started hearing about the frugal billionaire Warren Buffett. I didn't know much about him then,
 just a few small things: he started investing when he was young, people called him the Oracle of Omaha, and he lived a simple life in the same house he bought in 1958.
