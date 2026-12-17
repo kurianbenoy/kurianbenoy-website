@@ -1,0 +1,23 @@
+---
+title: Behaviours of Servant Leaders
+author: Kurian Benoy
+date: 2026-12-17
+categories: [Life, Python, open source]
+image: travis-pycon-india-2018.png
+---
+
+In his keynote at PyCon India 2018, [Travis Oliphant](https://twitter.com/teoliphant) shared these 9 behaviours of servant leaders:
+
+1. **Serve first**
+2. **Build trust**
+3. **Live your values**
+4. **Listen to understand**
+5. **Think about your thinking**
+6. **Add value to others**
+7. **Demonstrate courage**
+8. **Increase your influence**
+9. **Live your transformation**
+
+For full video check-out this:
+
+{{< video https://www.youtube.com/watch?v=HwNR_Eul5Mo >}}
