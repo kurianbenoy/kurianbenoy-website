@@ -1,20 +1,20 @@
 ---
-title: I build an Apple Widget - for tracking whisper-normalizer downloads
+title: I built an Apple Widget - for tracking whisper-normalizer downloads
 author: Kurian Benoy
 date: 2026-12-17
 categories: [Claude, AI, DeepLearning, Life]
-images: 
+image: claude-widget-latest.png
 ---
 
 Yesterday, I noticed that Claude had released this Claude Widgets features.
 
 {{< tweet claudeai 2132534213522149429 >}}
 
-I started hacking something cool with it and quickly came with an idea to build an
-widget to track my most popular open-source package, [whisper-normalizer](https://pypi.org/project/whisper-normalizer/) downloads.
+I started hacking something cool with it and quickly came with an idea to build a
+widget to track my most popular open-source package, [whisper-normalizer downloads](https://pypi.org/project/whisper-normalizer/).
 
-After 4-5 iterations after fixing the colours, how numbers are displayed, how the charts should be shown. TADA, the widget is ready. 
+After 4-5 iterations of fixing the colours, how numbers are displayed, how the charts should be shown. TADA, the widget is ready. 
 
 ![whisper-normalizer downloads widget on my iPhone home screen](claude-widget-latest.png)
 
-It's pretty cool, to build your own widgets and with all the progress in building applications with LLMs it's now truely the age of personal-software.
+It's pretty cool, to build your own widgets and with all the progress in building applications with LLMs it's now truly the age of personal-software.
