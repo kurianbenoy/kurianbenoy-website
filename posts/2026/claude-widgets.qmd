@@ -17,4 +17,6 @@ After 4-5 iterations of fixing the colours, how numbers are displayed, how the c
 
 ![whisper-normalizer downloads widget on my iPhone home screen](claude-widget-latest.png)
 
+![The widget's small, medium and large layouts](claude-widget-sizes.png)
+
 It's pretty cool, to build your own widgets and with all the progress in building applications with LLMs it's now truly the age of personal-software.
