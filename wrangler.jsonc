@@ -1,0 +1,20 @@
+{
+  "name": "kurianbenoy-website",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./docs",
+    "binding": "ASSETS",
+    // worker/index.js resolves URLs, so that .html links keep working unchanged.
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  }
+  // Add after kurianbenoy.org is active on Cloudflare:
+  // "routes": [
+  //   { "pattern": "kurianbenoy.org", "custom_domain": true },
+  //   { "pattern": "www.kurianbenoy.org", "custom_domain": true }
+  // ]
+}
