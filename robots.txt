@@ -4,4 +4,4 @@ Crawl-delay: 60
 Disallow: /cgi-bin/
 Disallow: /posts/
 Disallow: /talks/
-Sitemap: https://kurianbenoy.com/sitemap.xml
+Sitemap: https://kurianbenoy.org/sitemap.xml
