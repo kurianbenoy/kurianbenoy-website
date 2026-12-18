@@ -1,0 +1,904 @@
+---
+title: "Digital transformation of Malayalam: Challenges, Ethics and Opportunities"
+author: Kurian Benoy
+subtitle: AICTE–VAANI National Conference, ASIET Kalady.
+date: 2026-12-18
+date-format: full
+comments: false
+title-slide-attributes:
+  data-background-color: "#0E2F2A"
+resources:
+  - "*.mp4"
+format:
+  revealjs:
+    theme: [default, theme.scss]
+    width: 1280
+    height: 720
+    margin: 0.08
+    slide-number: c/t
+    transition: fade
+    background-transition: fade
+    hash-type: number
+    footer: "Kurian Benoy · AICTE–VAANI 2026 · Digital transformation of Malayalam"
+---
+
+## ⚠️ Disclaimer {background-color="#E8B23A" .statement}
+
+You were promised **Santhosh Thottingal**, who had to withdraw at the last minute.
+
+You got me, and a talk made in **1 day**.
+
+Santhosh makes Malayalam fonts. I just typed in one.
+
+
+## OpenAI Skydive demo {background-color="#0E2F2A" .dark}
+
+::: {.video-frame}
+<video data-autoplay controls src="sky_dive_techtravel_eat.mp4"></video>
+:::
+
+## Explainer videos eloquently in Malayalam {background-color="#0E2F2A" .dark}
+
+::: {.video-frame}
+<video data-autoplay controls src="El_Nino_Explain.planet.mp4"></video>
+:::
+
+## Ezhutachan trend by Paragon bakery {background-color="#0E2F2A" .dark}
+
+::: {.video-frame}
+<video data-autoplay controls src="Ezutachan_trend_paragon.mp4"></video>
+:::
+
+## We are living in exciting times {background-color="#E8B23A" .statement}
+
+Malayalam is moving out of the "low-resource" category: in speech, in LLMs, in live translation and in open data.
+
+## Speech recognition: useful, but not solved
+
+::: {.stats}
+::: {.stat .brick}
+[18.9%]{.num}
+Malayalam word error rate: about **1 in 5** words wrong
+:::
+::: {.stat}
+[5.0%]{.num}
+Hindi word error rate: about **1 in 20** words wrong
+:::
+:::
+
+Best system tested (Sarvam Audio), on unscripted phone conversations.
+
+::: {.source}
+Source: [Voice of India benchmark, Table 2(a), arXiv:2604.19151 (2026)](https://arxiv.org/abs/2604.19151)
+:::
+
+## LLMs: useful Malayalam, uneven on culture
+
+::: {.stats}
+::: {.stat .brick}
+[72.6%]{.num}
+GPT-4o accuracy on **Malayalam** exam questions
+:::
+::: {.stat}
+[78.6%]{.num}
+GPT-4o accuracy on **Hindi** exam questions
+:::
+:::
+
+Across Indic languages, models do worse on arts, humanities, law and governance than on STEM.
+
+::: {.source}
+Source: [MILU benchmark, Table 3, arXiv:2411.02538 (NAACL 2025)](https://arxiv.org/abs/2411.02538). GPT-4o is an older model; newer ones may score higher.
+:::
+
+## Live speech translation now speaks Malayalam
+
+- Google's Gemini live translation model lists Malayalam among its 70+ supported languages.
+- Supported does not mean measured: we still need good public benchmarks for Malayalam.
+
+::: {.source}
+Source: [Google, Live translation with the Gemini Live API](https://ai.google.dev/gemini-api/docs/live-api/live-translate) (accessed 18 December 2026). The benchmark point is my own view.
+:::
+
+## Open data has grown, but the gap is large
+
+::: {.stats}
+::: {.stat .brick}
+[1.05 B]{.num}
+**Malayalam** words of open web text
+:::
+::: {.stat}
+[11.17 B]{.num}
+**Hindi** words of open web text
+:::
+:::
+
+That is roughly a tenth of Hindi. In speech, IndicVoices has collected 23,700 hours across 22 Indian languages, including Malayalam.
+
+::: {.source}
+Sources: [FineWeb2 dataset card](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) (train split) · [IndicVoices dataset card](https://huggingface.co/datasets/ai4bharat/IndicVoices)
+:::
+
+## Malayalam does better online than its size suggests
+
+::: {.stats}
+::: {.stat}
+[10th]{.num}
+by **speakers**, among India's scheduled languages (34.8 million, Census 2011)
+:::
+::: {.stat .gold}
+[6th]{.num}
+by **open web text**, among the same languages (size in bytes)
+:::
+:::
+
+Worldwide, it ranks around 50th on both measures.
+
+::: {.source}
+Sources: [Census 2011, Table C-16](https://censusindia.gov.in/nada/index.php/catalog/10209), via [Wikipedia](https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers_in_India) · [FineWeb2 language distribution](https://github.com/huggingface/fineweb-2/blob/main/fineweb2-language-distribution.csv), my ranking · [World speaker rank: Insider Monkey, from Ethnologue](https://www.insidermonkey.com/blog/50-most-spoken-languages-in-the-world-1194779/)
+:::
+
+::: {.notes}
+Web text rank depends on the measure: 6th by bytes, 7th by words or documents. World rank in FineWeb2, which excludes English: 46th by bytes, 51st by documents, 55th by words.
+:::
+
+## Fewer people, bigger digital footprint
+
+| | Malayalam | Odia |
+|:--|:--|:--|
+| **People** (Kerala / Odisha, 2026) | 3.62 crore | **4.72 crore** |
+| **Open web text** | **1,054 million words** | 334 million words |
+| **Wikipedia** | **89,659 articles** | 21,410 articles |
+| **In OpenAI's Whisper** (2022) | **Yes** | No |
+| **GPT-4o on exam questions** | **72.6%** | 70.1% |
+| **Speech recognition errors** (lower is better) | 18.9% | **14.0%** |
+
+: {.datasets .compact tbl-colwidths="[44,28,28]"}
+
+Early volunteer work gave Malayalam a head start. Speech is where we still have to catch up.
+
+::: {.source}
+Sources: State population projections for 2026, via Statistics Times ([Kerala](https://statisticstimes.com/demographics/india/kerala-population.php), [Odisha](https://statisticstimes.com/demographics/india/odisha-population.php)) · [FineWeb2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) · Wikipedia statistics ([ml](https://ml.wikipedia.org/wiki/Special:Statistics), [or](https://or.wikipedia.org/wiki/Special:Statistics), 18 December 2026) · [Whisper](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) · [MILU](https://arxiv.org/abs/2411.02538) · [Voice of India](https://arxiv.org/abs/2604.19151). The head start is my own reading.
+:::
+
+::: {.notes}
+Per person, that is about 29 words of open web text for Malayalam and 7 for Odia: four times as much.
+These are state populations. By mother tongue in Census 2011 the gap is smaller: Malayalam 3.48 crore, Odia 3.75 crore.
+The numbers show the lead, not its cause. Literacy, internet access and the diaspora may matter too.
+If asked about speech: Odia does better on Voice of India (Sarvam Audio, the best system). That benchmark already accepts valid alternative spellings, so spelling does not explain this gap away. The next slide shows how much spelling matters.
+:::
+
+## Spelling inflates Malayalam's errors more
+
+| Error rate, % | Malayalam: WER → OIWER | Drop | Odia: WER → OIWER | Drop |
+|:--|:--|:--|:--|:--|
+| **Canary** | 30.1 → 16.0 | **−14.1** | 19.7 → 11.4 | −8.3 |
+| **IndicConformer** | 32.2 → 18.8 | **−13.4** | 20.6 → 12.1 | −8.5 |
+| **Gemini 2.5 Pro** | 37.0 → 20.8 | **−16.2** | 30.3 → 16.2 | −14.1 |
+| **Sarvam Saarika v2** | 40.3 → 24.0 | **−16.3** | 31.9 → 19.3 | −12.6 |
+| **Microsoft Azure** | 53.5 → 37.1 | **−16.4** | 38.1 → 25.7 | −12.4 |
+| **Meta MMS** | 68.5 → 61.7 | −6.8 | 54.7 → 45.1 | **−9.6** |
+| **Average drop** | | **−13.9** | | −10.9 |
+
+: {.datasets .compact tbl-colwidths="[24,26,12,26,12]"}
+
+**WER** counts every spelling difference; **OIWER** accepts valid spellings. Odia still has fewer errors on all six systems.
+
+::: {.source}
+Source: [Bhogale et al., Table 3, arXiv:2603.00941 (2026)](https://arxiv.org/html/2603.00941v1), by AI4Bharat and Sarvam AI, on the IndicVoices benchmark. Drops, in percentage points, are my own calculation.
+:::
+
+::: {.notes}
+With the best system, Canary, nearly half of Malayalam's "errors" were valid ways to write the same word, such as splitting or joining it.
+Malayalam drops more on five of the six systems. Meta MMS is the exception.
+Gap between the two languages, WER then OIWER: Canary 10.4 to 4.6, IndicConformer 11.6 to 6.7, Gemini 6.7 to 4.6, Saarika 8.4 to 4.7, Azure 15.4 to 11.4, Meta MMS 13.8 to 16.6.
+Not a general rule: on Sarvam's own Saaras V4 figures (Vistaar, LLM-WER), the gap widens from 3.9 to 7.3 points.
+OIWER = Orthographically-Informed Word Error Rate. Language experts checked the accepted spellings.
+The previous slide's 18.9% and 14.0% also use OIWER, but on a different benchmark (Voice of India, phone conversations). Both show Odia ahead.
+The paper cites Kavya Manohar's work on why word error rate is harsh on Malayalam.
+:::
+
+## The technology behind OpenAI Skydive
+
+::: {.cards style="grid-template-columns: repeat(4, 1fr);"}
+::: {.card .brick}
+[1 · Hears]{.who}
+Your voice goes straight into the model as **audio tokens**
+:::
+::: {.card}
+[2 · Sees]{.who}
+A **live video feed** of the whole desktop, not a loop of screenshots
+:::
+::: {.card .gold}
+[3 · Thinks]{.who}
+A **GPT-6 family** model, which can start before you finish speaking
+:::
+::: {.card}
+[4 · Acts]{.who}
+**Clicks, types and navigates** apps; replies with on-screen text and drawings
+:::
+:::
+
+A faster streaming pipeline ties it together: OpenAI says it reacts to the screen **17× faster** than its earlier computer use.
+
+::: {.source}
+Source: [OpenAI, Meet Skydive (14 December 2026)](https://openai.com/index/meet-skydive/). Speed is OpenAI's own figure, for the Default tier.
+:::
+
+::: {.notes}
+Link back to the demo: the Malayalam commands need no separate speech-to-text step that OpenAI describes; the audio itself goes into the model.
+Safety: checks run in real time and can block an action. Skydive pauses for review before some actions, such as sending a message or permanently deleting files. Moving the mouse takes back control.
+Speed: 17× is response time (seeing new information and clicking), against GPT-6.1 Terra on the Fast tier. Whole tasks on OSWorld 2.1 were over 5× faster: about 2 minutes instead of 11.
+Not stated in the announcement: the exact model, how it was trained, and which languages it supports. So we know Malayalam works from the demo, not from a published score.
+:::
+
+## {.cite-slide}
+
+::: {.cite-shot}
+![](cite-skydive-duo.png){fig-alt="arXiv page of the paper Skydive Duo: Bridge, Don't Swallow, submitted 16 December 2026"}
+
+[https://arxiv.org/abs/2612.27098](https://arxiv.org/abs/2612.27098)
+:::
+
+## Skydive Duo: speech on a frozen LLM
+
+::: {.cards}
+::: {.card .gold}
+[Frozen LLM]{.who}
+The language model stays untouched. A small speech module is attached, and **under 1%** of parameters are trained
+:::
+::: {.card .brick}
+[Listens while speaking]{.who}
+Full-duplex speech: it can be interrupted, and starts replying in about **160 ms**
+:::
+::: {.card}
+[Open research]{.who}
+From XPeng, Peking University, HKU and others, with **code and model links**
+:::
+:::
+
+Why it matters for us: could we add Malayalam speech to a strong LLM the same way? The paper does not test Malayalam.
+
+::: {.notes}
+Same name, different thing: the paper does not mention OpenAI or computer use. OpenAI's Skydive operates a computer; Skydive Duo is about speech conversation.
+"Bridge, don't swallow": other designs either retrain the LLM on raw audio, which can hurt its reasoning, or chain speech-to-text, LLM and text-to-speech, which loses tone and timing.
+Languages in its speech recognition tests include Mandarin, Cantonese, English, German, French, Russian and Arabic. No Indian language appears. Error rates are much higher for some languages, e.g. 56% for Hebrew on the 27B model.
+Submitted to arXiv on 16 December 2026. It is a preprint, and the numbers are the authors' own.
+:::
+
+## Why could Skydive understand Malayalam? {.stack-slide}
+
+::: {.stack}
+::: {.roof}
+[Skydive by ChatGPT]{.roof-title} [one multimodal AI system = **Speech + Vision + LLM**]{.roof-sub}
+:::
+
+::: {.pillars .fragment fragment-index=1}
+::: {.pillar .p-llm}
+[ഭാഷ · Language / LLM]{.p-head}
+[Groundwork: [mlmorph](https://github.com/smc/mlmorph), [IndicCorp](https://arxiv.org/abs/2212.05409), Wikipedia text]{.p-early}
+[[Vaaku2Vec · Adam Shamsudeen & team](https://github.com/adamshamsudeen/Vaaku2Vec)]{.chip} [[MalayaLLM · Vishnu](https://github.com/VishnuPJ/MalayaLLM)]{.chip}
+:::
+::: {.pillar .p-asr}
+[ശബ്ദം · Speech / ASR]{.p-head}
+[Groundwork: [Dhvani TTS](https://dhvani.sourceforge.net/doc/introduction.html), [Mlphon](https://phon.smc.org.in/)]{.p-early}
+[[MalWhisper · Kurian Benoy](https://huggingface.co/smcproject/malwhisper-v1-medium)]{.chip} [Kavya Manohar: [open ASR framework](https://kavyamanohar.com/post/kerala-science-congress-2023/), [subword ASR](https://kavyamanohar.com/post/malayalam-subword-asr/), [Koyal](https://kavyamanohar.com/post/koyal/) with Adalat AI]{.chip}
+:::
+::: {.pillar .p-ocr}
+[കാഴ്ച · Vision / OCR]{.p-head}
+[Groundwork: [Tesseract Malayalam](https://github.com/tesseract-ocr/tessdata_best)]{.p-early}
+[[SMC OCR](https://ocr.smc.org.in/)]{.chip} [[Granthappura · Shiju Alex & team](https://gpura.org/)]{.chip} [[Scanned books → Wikisource](https://meta.wikimedia.org/wiki/Malayalam_Wikisource)]{.chip}
+:::
+:::
+
+::: {.layer .l-data .fragment fragment-index=2}
+[Datasets & open source]{.l-head}
+[[SMC Malayalam Speech Corpus](https://blog.smc.org.in/malayalam-speech-corpus/) · Common Voice · [OpenSLR 63](https://www.openslr.org/63/) · [IndicVoices](https://arxiv.org/abs/2403.01926) · Wikipedia / Wikisource · open models & code]{.l-body}
+:::
+
+::: {.layer .l-base .fragment fragment-index=3}
+[Fonts, input & digitization: so we could *write* Malayalam at all]{.l-head}
+[[Rachana](https://en.wikipedia.org/wiki/K._H._Hussain): Hussain & Chitrajakumar · [Meera](https://gitlab.com/smc/fonts/meera): Hussain · [Manjari, Chilanka](https://smc.org.in/fonts/), [Swanalekha](https://swanalekha.smc.org.in/): Santhosh Thottingal · [Varamozhi](https://sites.google.com/site/cibu/history): Cibu Johny · Unicode]{.l-body}
+:::
+:::
+
+::: {.source}
+My own reading: OpenAI has not said what Skydive was trained on. Each underlined name links to its source.
+:::
+
+::: {.notes}
+Build up from the roof: the demo is the visible part; each click peels one layer down to the foundation nobody sees.
+This is my reading, not something OpenAI has confirmed. Say "work like this made it possible", not "OpenAI used this". The next slide has what is on record.
+"Understand", not "speak": OpenAI's announcement describes replies as on-screen text, not voice.
+Dhvani began in the Simputer project. Santhosh Thottingal took it over in 2006, rewrote much of it and added languages, including Malayalam.
+Vaaku2Vec is a 2018-era language model trained on Malayalam Wikipedia, by Adam Shamsudeen, Kamal K Raj and others. MalayaLLM adapts LLaMA-2, and later Gemma-2.
+MalWhisper fine-tunes OpenAI's Whisper on ICFOSS's IMaSC corpus: OpenAI's open model helped us too.
+Kavya Manohar's work, in order:
+1. Open framework for Malayalam speech to text, from the PhD "Linguistic Challenges in Malayalam Speech Recognition". Best oral presentation in its category (Scientific Social Responsibility), 35th Kerala Science Congress, February 2023.
+2. Subword ASR: Malayalam joins words so freely that no dictionary can list them all. Breaking words into syllable-based pieces (S-BPE) lowered word error rates and recovered unseen words. Paper in EURASIP Journal on Audio, Speech, and Music Processing, 2023. Code and a live dictation demo are open.
+3. Koyal: open speech models for Hindi, Kannada, Malayalam and Telugu, built with the team at Adalat AI. The Malayalam model is about 0.5 GB, runs on an ordinary laptop, and writes punctuation and digits. Released around the start of October 2026, so it shows where the field is now, not what Skydive learned from.
+:::
+
+## What OpenAI has said about Malayalam
+
+::: {.stats}
+::: {.stat .brick}
+[0.5 hours]{.num}
+of Malayalam audio with **Malayalam transcripts** in Whisper's training data
+:::
+::: {.stat}
+[892 hours]{.num}
+of Malayalam audio with **English translations** in the same training data
+:::
+:::
+
+- Since 2025, OpenAI also tests its models on Malayalam questions about Indian culture (IndQA).
+- For Skydive itself, the announcement gives no training data and no language list.
+
+::: {.source}
+Sources: [Whisper paper, Appendix E, arXiv:2212.04356 (2022)](https://arxiv.org/abs/2212.04356) · [OpenAI, Introducing IndQA (2025)](https://openai.com/index/introducing-indqa/) · [OpenAI, Meet Skydive (2026)](https://openai.com/index/meet-skydive/)
+:::
+
+::: {.notes}
+Whisper is an older, separate OpenAI model. It shows OpenAI had Malayalam speech data by 2022; it does not tell us what Skydive was trained on.
+IndQA has 2,278 questions in 12 languages, written with 261 experts. OpenAI says scores should not be compared across languages.
+:::
+
+## {.cite-slide}
+
+::: {.cite-shot}
+![](cite-ascii-past.png){fig-alt="Kavya Manohar's blog post The Ghost of ASCII Past, 17 May 2025"}
+
+[https://kavyamanohar.com/post/ascii-past/](https://kavyamanohar.com/post/ascii-past/)
+:::
+
+## Before Unicode: fonts that faked it
+
+::: {.cards}
+::: {.card .brick}
+[The hack]{.who}
+Take an ASCII font and replace the English letter shapes with Indian ones. Malayalam example: **MLTT-Revathi**
+:::
+::: {.card}
+[What it broke]{.who}
+Each font had its own mapping. In another font, the same text turned into gibberish. No sorting, no direct translation
+:::
+::: {.card .gold}
+[What Unicode fixed]{.who}
+One number for each character, on every device: **അ** is always U+0D05
+:::
+:::
+
+No Unicode text means no Malayalam search, no Malayalam Wikipedia and no Malayalam data for LLMs.
+
+::: {.source}
+Source: [Kavya Manohar, The Ghost of ASCII Past (17 May 2025)](https://kavyamanohar.com/post/ascii-past/).
+:::
+
+## From fonts to Unicode: when it happened
+
+| Year | What happened |
+|:-----|:--------------|
+| **1991** | Unicode 1.0 is published; Malayalam is added to Unicode |
+| **1999** | Rachana campaign and font, by K.H. Hussain and team (ASCII era) |
+| **2006** | Rachana becomes Unicode-compliant and free software (GNU GPL) |
+| **2007** | Meera, by K.H. Hussain with SMC |
+| **2014** | Chilanka, a handwriting font by Santhosh Thottingal |
+| **2016** | Manjari, by Santhosh Thottingal |
+
+: {.timeline tbl-colwidths="[14,86]"}
+
+::: {.source}
+Sources: [Unicode 1.0](https://www.unicode.org/versions/Unicode1.0.0/) · [Typotheque](https://typotheque.com/articles/malayalam-scripting-tradition-and-modernity) · [Hussain et al., TUGboat 2020](https://tug.org/TUGboat/tb41-2/tb128hussain-beyond.pdf) · [Devroye on Meera](https://luc.devroye.org/fonts-44365.html) · [Chilanka README](https://github.com/smc/Chilanka) · [Thottingal's archive](https://thottingal.in/archives/)
+:::
+
+::: {.notes}
+Sources disagree on when Rachana became a Unicode font: 2004 (Cibu Johny's history page), 2005 (Typotheque), 2006 (K.H. Hussain's own paper). I use the designer's date.
+Devroye dates Meera 2007-2008.
+Practical support came much later than 1991: Hussain's paper puts Malayalam Unicode support on GNU/Linux at around 2002 and on Windows XP at 2004.
+:::
+
+## The chillu dispute: ൺ ൻ ർ ൽ ൾ
+
+Should a chillu be its own character, or a consonant plus joining marks?
+
+::: {.cards}
+::: {.card .gold}
+[For new characters]{.who}
+India's IT ministry recommended it in **2004**. Cibu Johny argued for it in **2005**. Unicode 5.1 added them in **April 2008**
+:::
+::: {.card .brick}
+[Against]{.who}
+Rachana Aksharavedi and SMC: it cuts the chillu from its base letter, and **two spellings** of one word make fake web addresses easy
+:::
+::: {.card}
+[Looking back, 2013]{.who}
+Two Google authors, one of them Cibu Johny, found a median uptake of only **12%**, and were "not sure" they would ask for it again
+:::
+:::
+
+::: {.source}
+Sources: [Thottingal's report on Malayalam Unicode issues](https://thottingal.in/documents/ReportonMalayalamUnicodeIssues.pdf) · [SMC, L2/08-038 (2008)](https://www.unicode.org/L2/L2008/08038-smc-unicode51.pdf) · [Rachana, L2/05-308 (2005)](https://www.unicode.org/L2/L2005/05308-malayalam-probs.pdf) · [Pournader & Johny, L2/13-036 (2013)](https://www.unicode.org/L2/L2013/13036-chillus-uptake.pdf) · [Unicode 5.1](https://www.unicode.org/versions/Unicode5.1.0/)
+:::
+
+::: {.notes}
+Not "Google against Unicode". Malayalam community groups opposed one Unicode change. People on both sides were Malayalam computing pioneers.
+Google's link: Cibu Johny signs the 2013 paper as Google. I did not confirm that he worked there when he made the 2005 proposal.
+The exact 2013 wording: "In hindsight, we are not sure if we would do similarly and request the encoding of chillu forms if we knew what would happen in the Malayalam computing community."
+The 12% is the median for the most frequent chillu words in Google's web corpus in 2013. It is not a current figure.
+A 2006 letter to Unicode says the Chief Minister of Kerala, V.S. Achuthanandan, also intervened.
+Why it matters for AI: the same word can be stored two ways, so search, word error rate and tokenization can all treat it as two different words unless the text is normalized.
+:::
+
+## Open Malayalam text: billions of tokens
+
+| Dataset | By | Malayalam text |
+|:--------|:---|:---------------|
+| **Sangraha** (2024) | [AI4Bharat]{.ai4b} | **16.4 billion tokens**, of which 13.1 billion are synthetic |
+| **FineWeb2** (2025) | Hugging Face | **1.05 billion words** of web text |
+| **IndicCorp v2** (2022) | [AI4Bharat]{.ai4b} | **931 million tokens** |
+| **Malayalam Wikipedia** | Volunteers | **30.8 million words** in 89,659 articles |
+
+: {.datasets tbl-colwidths="[32,18,50]"}
+
+Most of the biggest one is machine-made. Text written by people is still the scarce part.
+
+::: {.source}
+Sources: [Sangraha, Table 1](https://arxiv.org/abs/2403.06350) · [FineWeb2 dataset card](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) · [IndicCorp v2](https://arxiv.org/abs/2212.05409) · [Malayalam Wikipedia statistics](https://ml.wikipedia.org/wiki/Special:Statistics) (18 December 2026). Words and tokens are different units, so do not compare them directly.
+:::
+
+::: {.notes}
+Sangraha Malayalam, in billions of tokens: 2.73 verified, 0.55 unverified, 13.13 synthetic. Synthetic is about 80%; it comes from large-scale translation and transliteration.
+Token counts depend on the tokenizer. Sangraha uses its own.
+These sets overlap: web crawls repeat the same pages, and Wikipedia appears in several. Do not add them up.
+SMC also curates a Malayalam text corpus, but I found no published word count for it.
+:::
+
+## Open Malayalam speech: hundreds of hours
+
+| Dataset | By | Malayalam audio |
+|:--------|:---|:----------------|
+| **Shrutilipi** | [AI4Bharat]{.ai4b} | **359 hours**, All India Radio news |
+| **SPRING-INX** | IIT Madras | **245 hours**, transcribed by people |
+| **Kathbath** | [AI4Bharat]{.ai4b} | **134 hours**, labelled by people |
+| **IndicVoices-R** | [AI4Bharat]{.ai4b} | **83 hours**, for text-to-speech |
+| **IMaSC** | ICFOSS | **50 hours**, 8 speakers, for text-to-speech |
+| **Common Voice** | Mozilla volunteers | **12 hours** recorded, under 5 validated |
+| **SMC Speech Corpus** | SMC volunteers | **1.6 hours**, 75 contributors |
+
+: {.datasets .compact tbl-colwidths="[26,24,50]"}
+
+Also from [AI4Bharat]{.ai4b}: **IndicVoices**, 23,700 hours in 22 languages, 11,200 transcribed.
+
+::: {.source}
+Sources: [Vistaar, Table 2](https://arxiv.org/abs/2305.15386) (Shrutilipi, Kathbath) · [SPRING-INX](https://arxiv.org/abs/2310.14654) · [IndicVoices-R](https://arxiv.org/abs/2409.05356) · [IMaSC](https://arxiv.org/abs/2211.12796) · [Common Voice](https://commonvoice.mozilla.org/en/languages) · [SMC](https://blog.smc.org.in/malayalam-speech-corpus/) · [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices)
+:::
+
+::: {.notes}
+I found no published Malayalam-only total for the current IndicVoices release, so the slide gives the 22-language total. IndicVoices-R is a subset made from it.
+Shrutilipi and Kathbath figures are the hours listed in Vistaar's training set.
+SPRING-INX: 245 hours is the first release (2023). A second phase exists, but I found no Malayalam figure for it.
+Common Voice, December 2026: the site shows 12 hours recorded and 2.8 validated; release 27.0 says 11.4 and 4.1.
+Compare with the Whisper slide: 0.5 hours of transcribed Malayalam in 2022.
+:::
+
+## {.cite-slide}
+
+::: {.cite-shot}
+![](indicvoices-map.png){fig-alt="Map of India showing the districts covered by IndicVoices in Phase 1 and Phase 2, coloured by language" style="background: #000;"}
+
+[https://ai4bharat.iitm.ac.in/blog/indic-voices/](https://ai4bharat.iitm.ac.in/blog/indic-voices/)
+:::
+
+::: {.notes}
+The post gives an earlier count: 7,348 hours from 16,237 speakers in 145 districts. The current dataset card says 23,700 hours, which is the figure on the previous slide.
+:::
+
+## {.cite-slide}
+
+::: {.cite-shot}
+![](cite-granthappura.png){fig-alt="Home page of Granthappura, the Keralam Digital Archive"}
+
+[https://gpura.org/](https://gpura.org/)
+:::
+
+## Granthappura: Kerala's printed past, online
+
+::: {.stats}
+::: {.stat .brick}
+[12.6 lakh]{.num}
+**pages** digitized and free to read
+:::
+::: {.stat}
+[11,251]{.num}
+**documents** in 17 languages, by 2,438 authors
+:::
+:::
+
+- Started by **Shiju Alex** and volunteers in 2009
+- Since 2022, part of the non-profit Indic Digital Archive Foundation
+- Support it: [gpura.org/donate](https://gpura.org/donate/)
+
+::: {.source}
+Sources: [Granthappura](https://gpura.org/) (18 December 2026) · [SAMHiTA, India International Centre](https://samhita.iicdelhi.in/events)
+:::
+
+::: {.notes}
+12.6 lakh is 1,261,565 pages, from the site's home page.
+Granthappura is an archive, not a vision model. The link to AI is that old scanned pages are what Malayalam OCR has to learn to read, and OCR can make them searchable.
+I found no evidence that any model on the next slide was trained on Granthappura scans. Do not claim it.
+Its volunteers also helped start the Gundert Portal at Tübingen: about 137,000 pages, nearly 24,000 of them transcribed as Malayalam text. The portal is run by the University Library of Tübingen and was funded by the German Research Foundation. Shiju Alex coordinated the transcribers.
+:::
+
+## Can AI read Malayalam pages?
+
+| Model | By | Malayalam word accuracy |
+|:------|:---|:------------------------|
+| **Sarvam Vision 2.1** | Sarvam | **90.2%** |
+| **Gemini 3.6 Flash** | Google | **84.4%** |
+| **Opus 5** | Anthropic | **82.4%** |
+| **GPT 6 Astra** | OpenAI | **80.1%** |
+| **Surya OCR 2** | Datalab | **76.6%** |
+
+: {.datasets .compact tbl-colwidths="[34,26,40]"}
+
+- A 2025 test: Malayalam was the **hardest of 10** Indian languages
+- Open data: [AI4Bharat]{.ai4b} **IndicDLP**, page layouts in 11 Indian languages
+
+::: {.source}
+Sources: [Sarvam Vision 2.1](https://www.sarvam.ai/blogs/sarvam-vision-2-1) (Sarvam's own benchmark; selected models) · [IndicVisionBench, Table 4 (2025)](https://arxiv.org/abs/2511.04727) · [IndicDLP](https://huggingface.co/datasets/ai4bharat/indicdlp)
+:::
+
+::: {.notes}
+Sarvam made the benchmark and reports the scores, so say "Sarvam reports". It covers documents from 1800 to today.
+Others in the same table for Malayalam: Bodhan Indic-OCR 86.38, Google Cloud Vision 76.06, Mistral OCR4 71.50, Azure Vision 10.16, AWS Textract 9.03.
+IndicDLP includes Malayalam.
+IndicVisionBench: the best model, Gemini 2.5, had a word-level error score of 59.64 for Malayalam, against 16.01 for Hindi. Lower is better. It tested older models, so do not compare it with the table.
+Tesseract was the groundwork: a 2024 ICON paper found it was the only one of five open OCR libraries that supported Malayalam.
+:::
+
+<!--
+## History of Malayalam {background-color="#0E2F2A" .dark .divider glyph="ച"}
+
+> I believe in history, which I learn from induce into.
+
+- But history is a bit like story-telling IMO.
+- Winners always write the history, not the losers
+
+## Key Figures in Malayalam Computing {background-color="#E8B23A" .statement}
+
+The typographers, free-software volunteers, academics and Wikimedians who took Malayalam digital
+
+## Fonts and Typography
+
+::: {.cards}
+::: {.card .gold}
+[K.H. Hussain & R. Chitrajakumar]{.who}
+Rachana Aksharavedi; digitized the traditional Malayalam script, including its conjuncts
+:::
+::: {.card .gold}
+[Rajeesh K. Nambiar]{.who}
+Malayalam fonts, typography and rendering, with SMC
+:::
+:::
+
+## Swathanthra Malayalam Computing (SMC)
+
+::: {.cards}
+::: {.card}
+[Santhosh Thottingal]{.who}
+Malayalam fonts (Meera, Manjari, Chilanka), Swanalekha input method, language tooling; later language engineering at Wikimedia
+:::
+::: {.card}
+[Praveen Arimbrathodiyil & Hiran Venugopalan]{.who}
+Malayalam support in Debian and the wider free-software ecosystem
+:::
+::: {.card}
+[Anivar Aravind]{.who}
+Advocacy for Indian-language computing, localization and open standards
+:::
+:::
+
+::: {.notes}
+Check before presenting: Meera font — likely designed by K.H. Hussain, not Santhosh Thottingal; Manjari and Chilanka are safer to credit to Santhosh. Hiran Venugopalan is known more for design and font work than for Debian.
+:::
+
+## Input, Unicode and Tools
+
+::: {.cards}
+::: {.card .brick}
+[Cibu Johny]{.who}
+Created Varamozhi, a popular Malayalam transliteration tool
+:::
+::: {.card .brick}
+[Unicode atomic chillu]{.who}
+Community encoding and standards discussions, involving SMC contributors
+:::
+:::
+
+::: {.notes}
+Check before presenting: the atomic chillu encoding was contested, and SMC members opposed it — don't say it "resolved" the problems.
+:::
+
+## Academia and Wikimedia
+
+::: {.cards}
+::: {.card}
+[Dr. Achuthsankar S. Nair]{.who}
+University of Kerala: Malayalam language technology and computational research
+:::
+::: {.card}
+[Dr. Elizabeth Sherly]{.who}
+IIITM-K: Indian-language and speech technologies
+:::
+::: {.card}
+[Wikimedia volunteers]{.who}
+Malayalam Wikipedia, Wikisource and Commons; also a corpus for NLP research
+:::
+:::
+
+## The Newer AI Wave
+
+::: {.cards}
+::: {.card .gold}
+[Kavya Manohar]{.who}
+Speech recognition for low-resource languages; Digital University Kerala and SMC
+:::
+::: {.card .gold}
+[Kurian Benoy]{.who}
+SMC member; M.Tech report at IIIT Kottayam on open-source, Whisper-based Malayalam ASR
+:::
+::: {.card .gold}
+[SMC OCR project]{.who}
+Tesseract-based tool for scanning Malayalam documents
+:::
+:::
+
+-->
+
+## Challenges {background-color="#0E2F2A" .dark .divider glyph="ഴ"}
+
+## Four main challenges
+
+::: {.numbered}
+1. Tokenization and the morphology of Malayalam
+2. Metrics for Malayalam
+3. Large AI companies lead the technology
+4. Adoption is still tricky
+:::
+
+## 1 · Tokenization and morphology
+
+| Read | What it shows |
+|:--|:--|
+| [Kavya Manohar, 2020](https://kavyamanohar.com/post/malayalam-morphological-complexity/) | Malayalam measured as **more morphologically complex** than the other Dravidian and European languages compared |
+| [Kavya Manohar, 2023](https://kavyamanohar.com/post/malayalam-subword-asr/) | **Subword pieces** beat whole words in Malayalam speech recognition |
+| [Santhosh Thottingal, 2026](https://thottingal.in/blog/2026/02/27/malayalam-tokenizer-llm/) | **The Broken Token**: LLMs cut Malayalam words into meaningless pieces |
+| [The Indic Token Tax, 2026](https://arxiv.org/abs/2611.13058) | The same content needs **1.95×** the tokens of English on GPT-4o, and 8.94× on GPT-4 |
+
+: {.datasets .compact tbl-colwidths="[32,68]"}
+
+::: {.notes}
+Nothing of my own to add here: these are the people to read.
+Example: one Malayalam word can carry a whole phrase. ഞാനിപ്പൊക്കൊണ്ടുവരാം means "I shall bring it soon", and no dictionary lists it (from Kavya Manohar's 2020 post).
+Santhosh Thottingal's point: a better tokenizer is necessary, but not sufficient.
+Token tax, Malayalam against English: GPT-4 8.94, GPT-4o 1.95, Sarvam-30B 1.62. More tokens mean higher cost, slower replies and less text in the context window. It is a preprint.
+:::
+
+## 2 · Measuring Malayalam is hard
+
+| Read | What it points out |
+|:--|:--|
+| [Manohar & Pillai, 2024](https://arxiv.org/abs/2409.02449) | Text normalization can drop vowel signs and make **WER look too good** |
+| [Thennal D. K. et al., 2024](https://arxiv.org/abs/2410.07400) | Argues for **character** error rate over word error rate |
+| [AI4Bharat, OIWER, 2026](https://arxiv.org/abs/2603.00941) | WER makes Malayalam **look worse**: 30.1% falls to 16.0% once valid spellings count |
+| [Sarvam AI, 2026](https://www.sarvam.ai/blogs/evaluating-indian-language-asr) | WER and CER punish valid **suffixes, code-mixing and number formats**; proposes an LLM as judge |
+
+: {.datasets .compact tbl-colwidths="[32,68]"}
+
+::: {.notes}
+The metrics fail in both directions: normalization can hide real errors, and plain WER can invent errors.
+30.1% to 16.0% is Canary, the best system in the OIWER paper.
+Even OIWER depends on a list of accepted spellings, which an LLM drafts and people correct.
+Sarvam sells speech recognition, and its judge is itself an LLM. The post shows no comparison with human judgement.
+:::
+
+## {.cite-slide}
+
+::: {.cite-shot}
+![](cite-mteb-scores.png){fig-alt="Santhosh Thottingal's blog post What Do MTEB Scores Mean, and How Should You Choose an Embedding Model?, 9 October 2026"}
+
+[https://thottingal.in/blog/2026/10/09/mteb-scores/](https://thottingal.in/blog/2026/10/09/mteb-scores/)
+:::
+
+::: {.notes}
+MTEB is the standard leaderboard for embedding models, the models behind search and RAG.
+Its top model scores 93.69 on Malayalam and 61.91 on English. Nobody believes it is better at Malayalam.
+Santhosh Thottingal's analogy: a classroom where every student gets a different question paper, but the marks go up on one board.
+For the second-ranked model, Qwen3-Embedding-8B, 84% of the Malayalam score comes from one translation-matching task, FLORES.
+So the problem is not only in speech: text benchmarks for Malayalam can mislead too.
+:::
+
+## 2 · Our measurements can be wrong {background-color="#0E2F2A" .dark}
+
+::: {.mishear}
+::: {.said}
+The patient says
+
+[പനി]{.word}
+
+fever
+:::
+::: {}
+The system writes
+
+[പന]{.word}
+
+palm tree
+:::
+::: {}
+The standard score says
+
+[0%]{.word}
+
+error
+:::
+:::
+
+OpenAI Whisper's standard cleanup for non-English text strips Malayalam vowel signs before scoring, so two different words become the same.
+
+::: {.source}
+Tested 18 December 2026 with `whisper_normalizer` 1.0.1: `BasicTextNormalizer` gives 0% word error; `MalayalamNormalizer` gives 100%. Problem described in [Manohar & Pillai (2024)](https://arxiv.org/abs/2409.02449).
+:::
+
+::: {.notes}
+Read it out: the patient says "pani", fever. The system writes "pana", palm tree. The standard score says: perfect, zero errors.
+Remove the "i" sign from പനി and you are left with പന.
+The word pair is an illustration of the scoring problem, not a recorded hospital case.
+:::
+
+## 3 · Big AI companies set the pace
+
+- Unique problems are harder to work on: compute and memory are out of reach for most
+- The unsexy solution keeps working: **just scale up**
+- We believed in small, fine-tuned LLMs. Three years on, large models win almost everywhere
+- Prompting them is useful, but is it a **research problem**?
+
+::: {.source}
+My own opinion.
+:::
+
+::: {.notes}
+I mean LLMs here. In speech, small and fine-tuned models still do well: the best system on the OIWER slide is a fine-tuned Canary, ahead of Gemini, and Koyal is a 0.5 GB Malayalam model.
+:::
+
+## 4 · Adoption: the missing D in R&D
+
+::: {.stats}
+::: {.stat .gold}
+[1 Nov 2025]{.num}
+Kerala's trial courts told to record witness statements with **speech-to-text**
+:::
+:::
+
+An encouraging sign, but adoption is nowhere near where it should be. We do the **R**; the **D** is still missing.
+
+::: {.source}
+Sources: [Onmanorama (1 October 2025)](https://www.onmanorama.com/news/kerala/2025/10/01/adalat-ai-kerala-high-court.html) · [Kavya Manohar, From Benchmarks to Benches (2025)](https://kavyamanohar.com/post/adalat-work/), on building it. The view on adoption is my own.
+:::
+
+::: {.notes}
+The Kerala High Court directed all trial courts to use the Adalat AI tool from 1 November 2025. I found no public report on how well the rollout has worked since.
+Kavya Manohar's post shows what the D looks like: visiting courts, watching judges use the system, training staff, and finding problems that test datasets had missed.
+:::
+
+## Opportunities {background-color="#0E2F2A" .dark .divider glyph="ഞ"}
+
+## I am fundamentally an optimist {background-color="#E8B23A" .statement}
+
+I believe AI can be a positive force.
+
+I don't really believe in AGI. I see **AI as normal technology**.
+
+## {.cite-slide}
+
+::: {.cite-shot}
+![](cite-ai-normal-technology.png){fig-alt="Knight First Amendment Institute page for the essay AI as Normal Technology"}
+
+[https://knightcolumbia.org/content/ai-as-normal-technology](https://knightcolumbia.org/content/ai-as-normal-technology)
+:::
+
+## Lessons from electricity
+
+::: {.portraits}
+::: {.portrait}
+![](faraday.jpg){fig-alt="Portrait of Michael Faraday"}
+
+[Michael Faraday]{.who}
+found the science
+:::
+::: {.portrait}
+![](edison.jpg){fig-alt="Portrait of Thomas Edison"}
+
+[Thomas Edison]{.who}
+turned it into a system people could use
+:::
+:::
+
+AI today is somewhere **between Faraday and Edison**.
+
+::: {.source}
+Comparison: Jeremy Howard, as described by [Eric Gilliam, Answer.AI (2024)](https://www.answer.ai/posts/2024-01-26-freaktakes-lessons.html). Photos: public domain, Wikimedia Commons ([Faraday](https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting_crop.jpg), [Edison](https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg)).
+:::
+
+## {.cite-slide}
+
+::: {.cite-shot}
+![](cite-great-rd-labs.png){fig-alt="Answer.AI article: Lessons from history's greatest R&D labs, by Eric Gilliam"}
+
+[https://www.answer.ai/posts/2024-01-26-freaktakes-lessons.html](https://www.answer.ai/posts/2024-01-26-freaktakes-lessons.html)
+:::
+
+## The ChatGPT moment {background-color="#0E2F2A" .dark .divider glyph="ഉ"}
+
+30 November 2022
+
+## Learn from the great entrepreneurs of the past
+
+::: {.portraits style="grid-template-columns: 1fr 1fr 2fr;"}
+::: {.portrait}
+![](ramachandran.jpg){fig-alt="M.P. Ramachandran, founder of Jyothy Labs" style="height: 260px;"}
+
+[M.P. Ramachandran]{.who}
+Jyothy Labs · Ujala
+:::
+::: {.portrait}
+![](kochouseph.jpg){fig-alt="Kochouseph Chittilappilly, founder of V-Guard and Wonderla" style="height: 260px;"}
+
+[Kochouseph Chittilappilly]{.who}
+V-Guard · Wonderla
+:::
+::: {.portrait}
+![](titan-story.jpg){fig-alt="Still from the series Made in India: A Titan Story" style="height: 260px;"}
+
+[Titan: J.R.D. Tata & Xerxes Desai]{.who}
+Desai, first MD · Bhaskar Bhat, second MD\
+*Still: Made in India: A Titan Story*
+:::
+:::
+
+::: {.source}
+Photos: [Jyothy Labs](https://www.jyothylabs.com/) · [Augustus Binu, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Kochouseph_Chittilappilly_DS.jpg) · Amazon MX Player series still, via [India TV](https://www.indiatvnews.com/entertainment/news/made-in-india-a-titan-story-release-date-announced-naseeruddin-shah-jim-sarbh-s-series-looks-gripping-watch-2026-05-26-1042508)
+:::
+
+## Malayalam can be a business
+
+::: {.portraits}
+::: {.portrait}
+![](saneem.jpg){fig-alt="Saneem Perinkadakkat, co-founder of ClusterDev" style="height: 260px;"}
+
+[ClusterDev · Manglish Keyboard]{.who}
+Saneem Perinkadakkat, co-founder
+:::
+::: {.portrait}
+![](entri-founders.jpg){fig-alt="The founders of Entri, Mohammed Hisamuddin and Rahul Ramesh" style="height: 260px;"}
+
+[Entri]{.who}
+Mohammed Hisamuddin & Rahul Ramesh, founders
+:::
+:::
+
+::: {.source}
+Entri photo: [The News Minute (2019)](https://www.thenewsminute.com/kerala/advantage-local-language-how-kerala-based-edu-start-helping-govt-job-aspirants-104546)
+:::
+
+::: {.notes}
+ClusterDev's other co-founders are Ajnas, Arjun and Jazeem (Wellfound). Its site says Manglish Keyboard has 25M+ downloads.
+Entri: FY24 revenue is reported at about Rs 70 crore, with a loss of about Rs 37 crore. It teaches in several Indian languages, not only Malayalam.
+:::
+
+## One of you can mentor, or become, the person who starts Kerala's next ₹100 crore business {background-color="#E8B23A" .statement}
+
+## നന്ദി. Thank you. {background-color="#0E2F2A" .dark .divider glyph="മ"}
+
+Kurian Benoy · [kurianbenoy.org](https://kurianbenoy.org)
