@@ -10,7 +10,15 @@
 <atom:link href="https://kurianbenoy.org/slides.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sun, 21 Sep 2025 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title></title>
+  <dc:creator>Kurian Benoy</dc:creator>
+  <link>https://kurianbenoy.org/talks/aicte-vaani-national-conference-2026/</link>
+  <description><![CDATA[ undefined ]]></description>
+  <guid>https://kurianbenoy.org/talks/aicte-vaani-national-conference-2026/</guid>
+  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title></title>
   <dc:creator>Kurian Benoy</dc:creator>
@@ -125,7 +133,7 @@
   <link>https://kurianbenoy.org/talks/proposals/pyconind.html</link>
   <description><![CDATA[ undefined ]]></description>
   <guid>https://kurianbenoy.org/talks/proposals/pyconind.html</guid>
-  <pubDate>Thu, 17 Dec 2026 04:23:26 GMT</pubDate>
+  <pubDate>Fri, 18 Dec 2026 03:53:47 GMT</pubDate>
 </item>
 </channel>
 </rss>
