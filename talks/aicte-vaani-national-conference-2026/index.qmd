@@ -1,7 +1,7 @@
 ---
 title: "Digital transformation of Malayalam: Challenges, Ethics and Opportunities"
 author: Kurian Benoy
-subtitle: AICTE–VAANI National Conference, ASIET Kalady.
+subtitle:  Advanced Computational Intelligence for Malayalam Language Processing, Adi Shankara Institute of Engineering and Technology, Kalady.
 date: 2026-12-18
 date-format: full
 comments: false
@@ -19,7 +19,7 @@ format:
     transition: fade
     background-transition: fade
     hash-type: number
-    footer: "Kurian Benoy · AICTE–VAANI 2026 · Digital transformation of Malayalam"
+    footer: "Kurian Benoy · Advanced Computational Intelligence  for Malayalam Language Processing "
 ---
 
 ## ⚠️ Disclaimer {background-color="#E8B23A" .statement}
