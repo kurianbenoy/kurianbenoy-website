@@ -43,6 +43,8 @@ comments: false
 
 These are the list of talks I have delivered:
 
+- Digital transformation of Malayalam: Challenges, Ethics and Opportunities | [AICTE–VAANI National Conference 2026 on  Advanced Computational Intelligence for Malayalam Language Processing](https://www.adishankara.ac.in/event-details/aicte-vaani-national-conference-2026), Adi Shankara Institute of Engineering and Technology, Kalady. | December 18, 2026 | [Slides](./talks/aicte-vaani-national-conference-2026/index.qmd)
+
 - Mental Models for the four years that matter | Govt. Model Engineering College, Thrikkakara, Kochi| August 19, 2026 | [Slides](https://speakerdeck.com/kurianbenoy/mental-models-for-the-four-years-that-matter)
 
 - Beyond English: Advancing Indic Language AI with Sarvam-M and Bulbul-v2 | [AI Converge Meetup sponsored by Weights and Biases](https://lu.ma/hrmt0kne) | May 31, 2025 | [Slides](https://gamma.app/docs/Beyond-English-Advancing-Indic-Language-AI-with-Sarvam-M-and-Bulb-40zwt6k8bji827k)
