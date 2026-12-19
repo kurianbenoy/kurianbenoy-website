@@ -12,8 +12,10 @@
     "not_found_handling": "none",
     "run_worker_first": true
   },
+  // Routes run in front of the proxied DNS records, which still point at GitHub Pages.
+  // Those records must stay "Proxied" in Cloudflare for the Worker to receive traffic.
   "routes": [
-    { "pattern": "kurianbenoy.org", "custom_domain": true },
-    { "pattern": "www.kurianbenoy.org", "custom_domain": true }
+    { "pattern": "kurianbenoy.org/*", "zone_name": "kurianbenoy.org" },
+    { "pattern": "www.kurianbenoy.org/*", "zone_name": "kurianbenoy.org" }
   ]
 }
